@@ -1,38 +1,72 @@
-.App {
+ .ui.main {
+  max-width: 100%;
+  margin: 2rem auto;
+  padding-top: 4rem;
+}
+
+/* Style the form container */
+.ui.form {
+  background: #e8e9de;
+  padding: 1.5rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  
+}
+
+/* Ensure a bit of spacing between fields */
+.ui.form .field {
+  margin: 1rem;
+}
+
+/* Style input focus state for clarity */
+.ui.form .field input:focus {
+  border-color: #2185d0;
+  box-shadow: 0 0 0 2px rgba(33, 133, 208, 0.2);
+}
+
+/* Style the add button */
+.ui.button.blue {
+  background-color: #2185d0 !important;
+  color: #ffffff !important;
+  padding: 0.75rem 1.5rem;
+}
+
+/* Button hover state */
+.ui.button.blue:hover {
+  background-color: #1678c2 !important;
+}
+
+/* Heading styling inside the form wrapper */
+.ui.main h2 {
   text-align: center;
+  margin-bottom: 1rem;
+  color: #333;
+}
+.ui.form .field {
+  margin-bottom: 1rem;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.ui.form > .ui.button.blue {
+  margin-top: 0.5rem;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
+.ui.inline-group {
+  display: inline-flex;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  gap: 0.5rem;
+}
+/* .ui.celled.list{
+  margin: 60px;
+} */
+.main{
+   max-width: 100%;
+  margin: 2rem auto;
+  padding-top: 4rem;
+}
+.ui.search .ui.icon.input input {
+  background-color: rgb(231, 222, 222); /* input background */
+  color: rgb(8, 8, 8); 
+  border-width: 2px; 
+  width: 100%;                /* text color */
 }
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
